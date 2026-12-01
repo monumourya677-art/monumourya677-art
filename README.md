@@ -1,10 +1,10 @@
-# about me 
-## my introducion
+# about me
+## my introduction
 **i am learning programming**
-## my skills 
+## my skills
 - c programming
-- practice programing
+- practice programming
 
-  *i like lrarning new things*
+  *i like learning new things*
   
   [ visit my github](https://github.com/monumourya677-art/monumourya677-art/edit/main/README.md)
